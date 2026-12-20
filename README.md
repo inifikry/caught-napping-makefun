@@ -4,21 +4,20 @@
 
 # Caught Napping on the Job
 
-A wordless Christmas Eve picture drawn entirely by code: Santa's reindeer is
-fast asleep with its head on a gift box, dreaming of a carrot, caught
-mid-harnessing -- one strap on with its bells, the other slipped off around
-its stretched-out leg, its loose end and buckle lying in the snow. The alarm
-clock already shows midnight, the reins sag slack, and Santa waits in the
-loaded sleigh with his arms crossed, tapping his boot.
+A wordless picture drawn entirely with Pillow: Santa's reindeer is fast
+asleep in the snow on Christmas Eve, head pillowed on a present, red
+nose dimmed, drooling over a dream of one perfect carrot. The chest
+strap with its gold bells is on, but the other strap has slipped down
+around its outstretched front leg, buckle lying in the snow. Santa
+waits in the loaded sleigh, arms crossed, boot tapping, rein slack,
+while the alarm clock in the snow shows midnight.
 
 ## Run
-
-Requires Python 3 with Pillow.
 
 ```sh
 python3 main.py
 ```
 
-Writes a deterministic 1024x1024 PNG to `/output/entry.png`. The scene is
-rendered at 3x supersampling and downscaled with Lanczos for clean edges.
-No text, no randomness, no network.
+Writes a deterministic 1024x1024 PNG to `/output/entry.png`
+(supersampled 3x, then downscaled with LANCZOS). No network, no text
+in the picture. Requires Python 3.13 and Pillow.
